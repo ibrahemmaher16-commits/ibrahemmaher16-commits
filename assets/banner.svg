@@ -97,14 +97,14 @@
         <rect x="0" y="0" width="142" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
         <text x="71" y="18" text-anchor="middle" fill="#E2E8F0">AI-Native Building</text>
 
-        <rect x="154" y="0" width="132" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
-        <text x="220" y="18" text-anchor="middle" fill="#E2E8F0">Web &amp; Offline PWA</text>
+        <rect x="154" y="0" width="160" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+        <text x="234" y="18" text-anchor="middle" fill="#E2E8F0">Full-Stack Web Apps</text>
 
-        <rect x="298" y="0" width="122" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
-        <text x="359" y="18" text-anchor="middle" fill="#E2E8F0">Flutter Mobile</text>
+        <rect x="326" y="0" width="126" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+        <text x="389" y="18" text-anchor="middle" fill="#E2E8F0">Flutter Mobile</text>
 
-        <rect x="432" y="0" width="134" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
-        <text x="499" y="18" text-anchor="middle" fill="#E2C799">Arabic-First UX</text>
+        <rect x="464" y="0" width="136" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+        <text x="532" y="18" text-anchor="middle" fill="#E2C799">Arabic-First UX</text>
       </g>
     </g>
 
