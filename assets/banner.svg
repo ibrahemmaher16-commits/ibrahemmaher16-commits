@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Ibrahim Maher — Civil Engineer and AI-Powered Builder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#162032"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E2C799"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="15%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="85%" cy="75%" r="50%">
+      <stop offset="0%" stop-color="#E2C799" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#E2C799" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-width="0.6" stroke-opacity="0.09"/>
+    </pattern>
+
+    <pattern id="subgrid" width="200" height="200" patternUnits="userSpaceOnUse">
+      <path d="M 200 0 L 0 0 0 200" fill="none" stroke="#38BDF8" stroke-width="0.8" stroke-opacity="0.12"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="320" rx="20" ry="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Background -->
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#subgrid)"/>
+    <rect width="1200" height="320" fill="url(#glowLeft)"/>
+    <rect width="1200" height="320" fill="url(#glowRight)"/>
+
+    <!-- Top Accent Line -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accent)"/>
+
+    <!-- Right-side Architectural / Structural Motif (Civil Engineering meets Digital Systems) -->
+    <g transform="translate(885, 38)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Outer blueprint circle -->
+      <circle cx="135" cy="122" r="98" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1.2" stroke-dasharray="6 6"/>
+      <circle cx="135" cy="122" r="68" stroke="#E2C799" stroke-opacity="0.22" stroke-width="1"/>
+      <!-- Structural bridge / truss geometry -->
+      <polygon points="135,44 212,162 58,162" stroke="#E2C799" stroke-opacity="0.45" stroke-width="1.5"/>
+      <line x1="135" y1="44" x2="135" y2="162" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1.2"/>
+      <line x1="96" y1="103" x2="174" y2="103" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1.2"/>
+      <line x1="96" y1="103" x2="135" y2="162" stroke="#94A3B8" stroke-opacity="0.28" stroke-width="1"/>
+      <line x1="174" y1="103" x2="135" y2="162" stroke="#94A3B8" stroke-opacity="0.28" stroke-width="1"/>
+      <!-- Blueprint dimension baseline -->
+      <line x1="42" y1="184" x2="228" y2="184" stroke="#94A3B8" stroke-opacity="0.3" stroke-width="1"/>
+      <line x1="42" y1="178" x2="42" y2="190" stroke="#94A3B8" stroke-opacity="0.4" stroke-width="1"/>
+      <line x1="228" y1="178" x2="228" y2="190" stroke="#94A3B8" stroke-opacity="0.4" stroke-width="1"/>
+      <!-- Nodes -->
+      <circle cx="135" cy="44" r="4.5" fill="#E2C799"/>
+      <circle cx="58" cy="162" r="4" fill="#38BDF8"/>
+      <circle cx="212" cy="162" r="4" fill="#38BDF8"/>
+      <circle cx="135" cy="162" r="4" fill="#34D399"/>
+      <circle cx="96" cy="103" r="3" fill="#CBD5E1"/>
+      <circle cx="174" cy="103" r="3" fill="#CBD5E1"/>
+      <!-- Technical label -->
+      <text x="135" y="206" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#94A3B8" letter-spacing="2.2">BUILD · SHIP · SOLVE</text>
+    </g>
+
+    <!-- Left Content Block -->
+    <g transform="translate(64, 56)">
+      <!-- Eyebrow Pill -->
+      <rect x="0" y="0" width="388" height="30" rx="15" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+      <circle cx="18" cy="15" r="4.5" fill="#34D399"/>
+      <text x="32" y="19.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#CBD5E1" letter-spacing="1.4">CIVIL ENGINEER  ·  AI-POWERED BUILDER  ·  EGYPT</text>
+
+      <!-- Arabic Name Pill -->
+      <rect x="400" y="0" width="124" height="30" rx="15" fill="#1E293B" stroke="#E2C799" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="462" y="19.5" text-anchor="middle" font-family="'Segoe UI', Tahoma, Arial, sans-serif" font-size="14" font-weight="600" fill="#E2C799">إبراهيم ماهر</text>
+
+      <!-- Main Name -->
+      <text x="0" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="700" fill="#F8FAFC" letter-spacing="-0.8">Ibrahim Maher</text>
+
+      <!-- Subtitle -->
+      <text x="0" y="138" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="#CBD5E1">Turning real-life problems into practical, Arabic-first web &amp; mobile tools.</text>
+
+      <!-- Divider Accent -->
+      <rect x="0" y="164" width="76" height="3" rx="1.5" fill="url(#accent)"/>
+
+      <!-- Bottom Capability Chips -->
+      <g transform="translate(0, 186)" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#94A3B8">
+        <rect x="0" y="0" width="142" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+        <text x="71" y="18" text-anchor="middle" fill="#E2E8F0">AI-Native Building</text>
+
+        <rect x="154" y="0" width="132" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+        <text x="220" y="18" text-anchor="middle" fill="#E2E8F0">Web &amp; Offline PWA</text>
+
+        <rect x="298" y="0" width="122" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+        <text x="359" y="18" text-anchor="middle" fill="#E2E8F0">Flutter Mobile</text>
+
+        <rect x="432" y="0" width="134" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+        <text x="499" y="18" text-anchor="middle" fill="#E2C799">Arabic-First UX</text>
+      </g>
+    </g>
+
+    <!-- Subtle Frame Border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="19.5" ry="19.5" fill="none" stroke="#334155" stroke-opacity="0.7" stroke-width="1.5"/>
+  </g>
+</svg>
