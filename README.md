@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://ibrahemmaher16-commits.github.io/jidhr/">
-    <img src="https://img.shields.io/badge/Live_Product-Jidhr_(جِذر)-16A34A?style=for-the-badge&logo=bookstack&logoColor=white" alt="Try Jidhr Live" />
+  <a href="https://jidhr-web-693542605153.europe-west2.run.app">
+    <img src="https://img.shields.io/badge/Live_Product-Jidhr_(جِذر)-0E4D3B?style=for-the-badge&logo=bookstack&logoColor=white" alt="Try Jidhr Live" />
   </a>
   <a href="mailto:ibrahemmaher16@gmail.com">
     <img src="https://img.shields.io/badge/Email-ibrahemmaher16%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ibrahim Maher" />
@@ -22,7 +22,7 @@ I don't come from a traditional computer science background. Instead, I combine 
 
 - **Problem-First:** Every project starts from a real personal need, not a trend.
 - **Arabic-First & RTL-Native:** Crafting thoughtful Arabic user experiences that feel native, never translated as an afterthought.
-- **Privacy & Offline-First:** Free, lightweight tools that keep user data local and work without constant internet dependency.
+- **Clean Cloud Architecture:** Fast, lightweight web platforms with synced progress and zero bloat.
 - **Always Experimenting:** Exploring the latest AI workflows to go from idea to shipped product faster and cleaner.
 
 ---
@@ -32,17 +32,17 @@ I don't come from a traditional computer science background. Instead, I combine 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🌿 <a href="https://github.com/ibrahemmaher16-commits/jidhr">Jidhr (جِذر)</a> — Live &amp; Open Source</h4>
+      <h4>🌿 <a href="https://github.com/ibrahemmaher16-commits/jidhr">Jidhr (جِذر ٢.٠)</a> — Live &amp; Active</h4>
       <p>
-        <strong>Systematic Arabic Reading &amp; Knowledge-Building PWA.</strong><br/>
+        <strong>Systematic Arabic Reading, Calm Study &amp; Knowledge-Building Web Platform.</strong><br/>
         Built to replace scattered reading and forgotten highlights with a structured flow:
-        <em>Paths → Stations → Notes → Root Glossary → Spaced Repetition</em>.
+        <em>Curated Paths → Cover-to-Cover Books → Editorial Reader → Station Notes &amp; Quizzes → Spaced Repetition Vault</em>.
       </p>
       <p>
-        <code>Offline PWA</code> · <code>IndexedDB</code> · <code>Service Worker</code> · <code>EPUB</code> · <code>RTL-Native</code>
+        <code>React 19</code> · <code>TypeScript</code> · <code>Node.js</code> · <code>Firebase &amp; Firestore</code> · <code>Cloud Run</code> · <code>RTL-Native</code>
       </p>
       <p>
-        <a href="https://ibrahemmaher16-commits.github.io/jidhr/"><strong>→ Try Live App</strong></a> &nbsp;·&nbsp;
+        <a href="https://jidhr-web-693542605153.europe-west2.run.app"><strong>→ Try Live Platform</strong></a> &nbsp;·&nbsp;
         <a href="https://github.com/ibrahemmaher16-commits/jidhr"><strong>→ Explore Code</strong></a>
       </p>
     </td>
@@ -69,9 +69,9 @@ I don't come from a traditional computer science background. Instead, I combine 
 | Area | Focus & Tools |
 | :--- | :--- |
 | **Workflow** | AI-Assisted Development, Rapid Prototyping, Product Design, Real-Device QA |
-| **Web & PWA** | HTML, CSS, JavaScript, Progressive Web Apps, Local-First (`IndexedDB`, `Service Worker`), GitHub Pages |
+| **Web & Cloud** | React, TypeScript, Vite, Node.js, Express, Firebase Auth, Cloud Firestore, Google Cloud Run |
 | **Mobile** | Flutter & Dart |
-| **Design Values** | Clean RTL Arabic Typography, Zero-Bloat UX, Local Data Privacy, Accessibility |
+| **Design Values** | Clean RTL Arabic Typography, Zero-Bloat Editorial UX, Fast Performance, Accessibility |
 
 ---
 
@@ -80,4 +80,4 @@ I don't come from a traditional computer science background. Instead, I combine 
 Always happy to connect with fellow builders, AI experimenters, and anyone passionate about practical Arabic digital products.
 
 - **Email:** [ibrahemmaher16@gmail.com](mailto:ibrahemmaher16@gmail.com)
-- **Flagship Web App:** [Jidhr (جِذر)](https://ibrahemmaher16-commits.github.io/jidhr/)
+- **Flagship Web Platform:** [Jidhr (جِذر ٢.٠)](https://jidhr-web-693542605153.europe-west2.run.app)
