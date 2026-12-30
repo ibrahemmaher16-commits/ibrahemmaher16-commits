@@ -1,16 +1,83 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/banner.svg" alt="Ibrahim Maher — Civil Engineer & AI-Powered Builder" width="100%" />
+</p>
 
-<!--
-**ibrahemmaher16-commits/ibrahemmaher16-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://ibrahemmaher16-commits.github.io/jidhr/">
+    <img src="https://img.shields.io/badge/Live_Product-Jidhr_(جِذر)-16A34A?style=for-the-badge&logo=bookstack&logoColor=white" alt="Try Jidhr Live" />
+  </a>
+  <a href="mailto:ibrahemmaher16@gmail.com">
+    <img src="https://img.shields.io/badge/Email-ibrahemmaher16%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ibrahim Maher" />
+  </a>
+  <img src="https://img.shields.io/badge/Based_in-Egypt-1E293B?style=for-the-badge" alt="Based in Egypt" />
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+
+I'm **Ibrahim Maher** — a **Civil Engineer** from Egypt who builds practical web and mobile products using modern **AI tools**.
+
+I don't come from a traditional computer science background. Instead, I combine an **engineering problem-solving mindset** with **AI-assisted development** to turn real everyday friction into clean, focused software I actually use — and share with others.
+
+- **Problem-First:** Every project starts from a real personal need, not a trend.
+- **Arabic-First & RTL-Native:** Crafting thoughtful Arabic user experiences that feel native, never translated as an afterthought.
+- **Privacy & Offline-First:** Free, lightweight tools that keep user data local and work without constant internet dependency.
+- **Always Experimenting:** Exploring the latest AI workflows to go from idea to shipped product faster and cleaner.
+
+---
+
+### Featured Products
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🌿 <a href="https://github.com/ibrahemmaher16-commits/jidhr">Jidhr (جِذر)</a> — Live &amp; Open Source</h4>
+      <p>
+        <strong>Systematic Arabic Reading &amp; Knowledge-Building PWA.</strong><br/>
+        Built to replace scattered reading and forgotten highlights with a structured flow:
+        <em>Paths → Stations → Notes → Root Glossary → Spaced Repetition</em>.
+      </p>
+      <p>
+        <code>Offline PWA</code> · <code>IndexedDB</code> · <code>Service Worker</code> · <code>EPUB</code> · <code>RTL-Native</code>
+      </p>
+      <p>
+        <a href="https://ibrahemmaher16-commits.github.io/jidhr/"><strong>→ Try Live App</strong></a> &nbsp;·&nbsp;
+        <a href="https://github.com/ibrahemmaher16-commits/jidhr"><strong>→ Explore Code</strong></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>⏳ Muhla (مُهلَة) — In Development</h4>
+      <p>
+        <strong>Arabic-First Earn-to-Scroll App Blocker.</strong><br/>
+        A mobile app built to break mindless scrolling habits by pairing intentional micro-actions with mindful screen time.
+      </p>
+      <p>
+        <code>Flutter</code> · <code>Dart</code> · <code>Android</code> · <code>Digital Wellbeing</code>
+      </p>
+      <p>
+        <em>Private repository — currently in active development.</em>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### How I Build
+
+| Area | Focus & Tools |
+| :--- | :--- |
+| **Workflow** | AI-Assisted Development, Rapid Prototyping, Product Design, Real-Device QA |
+| **Web & PWA** | HTML, CSS, JavaScript, Progressive Web Apps, Local-First (`IndexedDB`, `Service Worker`), GitHub Pages |
+| **Mobile** | Flutter & Dart |
+| **Design Values** | Clean RTL Arabic Typography, Zero-Bloat UX, Local Data Privacy, Accessibility |
+
+---
+
+### Let's Connect
+
+Always happy to connect with fellow builders, AI experimenters, and anyone passionate about practical Arabic digital products.
+
+- **Email:** [ibrahemmaher16@gmail.com](mailto:ibrahemmaher16@gmail.com)
+- **Flagship Web App:** [Jidhr (جِذر)](https://ibrahemmaher16-commits.github.io/jidhr/)
